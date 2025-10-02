@@ -1,0 +1,14 @@
+.env
+config.json
+*.pyc
+__pycache__/
+*.mp3
+*.aac
+*.m4a
+*.srt
+*.mov
+*.mp4
+*.avi
+*.mkv
+.DS_Store
+*.txt
